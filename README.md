@@ -54,7 +54,19 @@ Offline analysis of the recorded session:
 
 ## Results
 
-Across multiple subjects, the target (oddball) condition consistently produced a clear positive deflection in the 300–600 ms window relative to the non-target condition — the expected P300 signature — validating the acquisition and processing pipeline end to end.
+The oddball paradigm and ERP extraction pipeline were run across multiple subjects. In every case, the target (oddball) condition produced a clear positive deflection within the 300–600 ms P300 window relative to the non-target condition — the expected P300 signature — confirming the acquisition and processing pipeline works consistently across different individuals, not just a single cherry-picked run.
+
+| Subject N | Subject J |
+|---|---|
+| ![Subject N, run 1](results/P300_ERP_N_01.png) | ![Subject J, run 1](results/P300_ERP_J_01.png) |
+| ![Subject N, run 2](results/P300_ERP_N_02.png) | ![Subject J, run 2](results/P300_ERP_J_02.png) |
+| ![Subject N, run 3](results/P300_ERP_N_03.png) | |
+
+| Subject M |
+|---|
+| ![Subject M, run 1](results/P300_ERP_M_01.png) |
+
+Full-resolution figures for all subjects/runs are in [`results/`](results).
 
 ## Engineering challenges & approach
 
